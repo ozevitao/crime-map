@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de Crimes - Relatório de Ocorrências</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mapa de Crimes - Relatório de Ocorrências</h1>
+            <p>Visualize as ocorrências criminais registradas na região. Passe o mouse sobre os pontos para ver detalhes.</p>
+        </header>
+        
+        <div class="map-container">
+            <div id="map"></div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total de Ocorrências</h3>
+                <span id="total-crimes">0</span>
+            </div>
+            <div class="stat-card">
+                <h3>Tipos de Crime</h3>
+                <span id="crime-types">0</span>
+            </div>
+            <div class="stat-card">
+                <h3>Municípios</h3>
+                <span id="municipalities">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="debug.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
